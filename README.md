@@ -1,7 +1,7 @@
 # madhur-portfolio
 
 # 👋 Hi, I'm Madhur Dhavre
-**Data Analyst | Aspiring Data Engineer**
+**Data Analyst **
 
 I specialize in **SQL, Python, Power BI, ETL concepts, data modeling, forecasting, and dashboard development**.  
 I’ve completed multiple internships and delivered end-to-end analytics & engineering-style projects.
